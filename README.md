@@ -54,8 +54,9 @@ includeif.gitdir:/github/workspace/.git/worktrees/*.path
 /usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
 /github/runner_temp/git-credentials-f64955e1-4c0f-40a9-a063-46def156b20e.config
 /usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-f64955e1\-4c0f\-40a9\-a063\-46def156b20e\.config
-/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexpremote.origin.url
 Removing credentials config '/home/runner/work/_temp/git-credentials-f64955e1-4c0f-40a9-a063-46def156b20e.config'
 0 ثانية
 Cleaning up orphan processes
 remote.origin.urlsafe.directory
+https://github.com/ghlef/SkillBridge-READMEhlyther.md/blob/main/.gitignore
