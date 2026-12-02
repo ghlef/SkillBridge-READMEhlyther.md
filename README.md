@@ -1,6 +1,6 @@
 # SkillBridge-READMEhlyther.md
 37
-https://github.com/actions/runner-images/issues/14748تخطي إلى المحتوى
+https://github.com/actions/runner-images/issues/ 
 w3c
 سبيكبيروس
 التنقل في المستودع
